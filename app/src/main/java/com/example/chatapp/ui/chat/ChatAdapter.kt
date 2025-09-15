@@ -4,6 +4,7 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
+import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.example.chatapp.R
 import com.example.chatapp.domain.model.Message
@@ -44,10 +45,42 @@ class ChatAdapter : RecyclerView.Adapter<RecyclerView.ViewHolder>() {
 
     private class OutVH(view: View) : RecyclerView.ViewHolder(view) {
         private val text: TextView = view.findViewById(R.id.messageText)
-        fun bind(m: Message) { text.text = m.text }
+        private val attachList: RecyclerView = view.findViewById(R.id.attachmentsList)
+        private val attachmentAdapter = AttachmentAdapter(view.context.contentResolver)
+
+        init {
+            attachList.layoutManager =
+                LinearLayoutManager(view.context, LinearLayoutManager.HORIZONTAL, false)
+            attachList.adapter = attachmentAdapter
+        }
+        fun bind(m: Message) {
+            text.text = m.text
+            if (m.attachments.isEmpty()) {
+                attachList.visibility = View.GONE
+            } else {
+                attachList.visibility = View.VISIBLE
+                attachmentAdapter.submit(m.attachments)
+            }
+        }
     }
     private class InVH(view: View) : RecyclerView.ViewHolder(view) {
         private val text: TextView = view.findViewById(R.id.messageText)
-        fun bind(m: Message) { text.text = m.text }
+        private val attachList: RecyclerView = view.findViewById(R.id.attachmentsList)
+        private val attachmentAdapter = AttachmentAdapter(view.context.contentResolver)
+
+        init {
+            attachList.layoutManager =
+                LinearLayoutManager(view.context, LinearLayoutManager.HORIZONTAL, false)
+            attachList.adapter = attachmentAdapter
+        }
+        fun bind(m: Message) {
+            text.text = m.text
+            if (m.attachments.isEmpty()) {
+                attachList.visibility = View.GONE
+            } else {
+                attachList.visibility = View.VISIBLE
+                attachmentAdapter.submit(m.attachments)
+            }
+        }
     }
 }

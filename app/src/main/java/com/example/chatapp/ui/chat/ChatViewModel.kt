@@ -73,13 +73,15 @@ class ChatViewModel (
                             id = UUID.randomUUID().toString(),
                             text = finalText,
                             senderId = "2",
-                            timestamp = System.currentTimeMillis()
+                            timestamp = System.currentTimeMillis(),
+                            attachments = _state.value.attachments
                         )
                     val resMsg = Message(
                         id = UUID.randomUUID().toString(),
                         text = "Message sent: $finalText",
                         senderId = "1",
-                        timestamp = System.currentTimeMillis()
+                        timestamp = System.currentTimeMillis(),
+                        attachments = _state.value.attachments
                     )
                     _state.update {
                         it.copy(
