@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:gravity="end"
     android:padding="8dp">
 
     <TextView
@@ -12,9 +12,22 @@
         android:layout_height="wrap_content"
         android:background="@drawable/bg_message_out"
         android:padding="12dp"
-        android:text="Outbox Message"
         android:textColor="@android:color/white"
         android:textSize="16sp"
-        tools:ignore="MissingConstraints" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="This is an outgoing message example." />
+
+<!--    <TextView-->
+<!--        android:id="@+id/messageTimestamp"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="@drawable/bg_message_out"-->
+<!--        android:textSize="10sp"-->
+<!--        android:textColor="@android:color/darker_gray"-->
+<!--        app:layout_constraintEnd_toEndOf="@id/messageText"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/messageText"-->
+<!--        android:layout_marginTop="4dp"-->
+<!--        tools:text="10:00 AM" />-->
 
 </androidx.constraintlayout.widget.ConstraintLayout>
