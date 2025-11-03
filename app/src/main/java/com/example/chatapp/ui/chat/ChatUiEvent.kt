@@ -1,8 +1,7 @@
 package com.example.chatapp.ui.chat
 
-interface ChatUiEvent {
-    data class OpenFilePicker(
-        val mimeTypes: Array<String> = arrayOf("*/*"),
-        val allowMultiple: Boolean = true
-    ): ChatUiEvent
+sealed interface ChatUiEvent {
+    data class ShowError(val message: String) : ChatUiEvent
+    data class NavigateToLogin(val reason: String? = null) : ChatUiEvent
+    data object ScrollToBottom : ChatUiEvent
 }

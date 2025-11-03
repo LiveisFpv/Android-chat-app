@@ -2,4 +2,15 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="chat_primary_bg">#FF000000</color>
+    <color name="chat_card_bg">#161616</color>
+    <color name="chat_chip_bg">#1F1F1F</color>
+    <color name="chat_divider">#242424</color>
+    <color name="chat_accent_green">#31C864</color>
+    <color name="chat_accent_blue">#3AA0FF</color>
+    <color name="chat_accent_purple">#8B5CF6</color>
+    <color name="chat_muted_text">#99FFFFFF</color>
+    <color name="chat_drawer_bg">#141414</color>
+    <color name="chat_drawer_divider">#1F1F1F</color>
+    <color name="chat_badge_bg">#2A2A2A</color>
 </resources>

@@ -1,6 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">ChatApp</string>
-    <string name="addButtonDesc">Add</string>
-    <string name="editTextHint">Type a message</string>
-    <string name="sendButton">Send</string>
+    <string name="app_name">Ollama Chat</string>
+    <string name="sendButton">Отправить</string>
+    <string name="content_description_open_drawer">Открыть меню</string>
+    <string name="placeholder_chat_name">ChatGPT</string>
+    <string name="content_description_new_chat">Новый чат</string>
+    <string name="empty_state_prompt">Чем я могу помочь?</string>
+    <string name="suggestion_create_image">Design</string>
+    <string name="suggestion_advise">Get advice</string>
+    <string name="suggestion_analyze">Analyze data</string>
+    <string name="hint_message">Спросите что-нибудь</string>
+    <string name="content_description_voice">Голосовой ввод</string>
+    <string name="hint_search_chat">Поиск</string>
+    <string name="action_new_chat">Новый чат</string>
+    <string name="empty_chats">Пока что у вас нет чатов</string>
+    <string name="placeholder_user">Гость</string>
+    <string name="action_sign_out">Выйти</string>
+    <string name="login_title">Войдите в аккаунт</string>
+    <string name="hint_login_email">Email</string>
+    <string name="hint_login_password">Пароль</string>
+    <string name="action_login">Войти</string>
+    <string name="error_login_required">Нужно войти, чтобы продолжить</string>
+    <string name="chat_session_subtitle">%1$d сообщений • %2$s</string>
+    <string name="action_rename_chat">Переименовать</string>
+    <string name="action_delete_chat">Удалить</string>
+    <string name="error_field_required">Поле обязательно</string>
+    <string name="error_invalid_email">Введите корректный email</string>
+    <string name="error_invalid_password">Пароль должен быть не короче 6 символов</string>
+    <string name="placeholder_user_email">%1$s</string>
 </resources>
