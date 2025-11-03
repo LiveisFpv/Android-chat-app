@@ -170,9 +170,10 @@
                 android:background="@android:color/transparent"
                 android:hint="@string/hint_message"
                 android:imeOptions="actionSend"
-                android:inputType="text"
+                android:inputType="text|textMultiLine"
                 android:textColor="@color/white"
-                android:textColorHint="@color/chat_muted_text" />
+                android:textColorHint="@color/chat_muted_text"
+                android:textLocale="auto" />
 
             <ImageButton
                 android:id="@+id/voiceButton"
@@ -226,7 +227,11 @@
                 android:id="@+id/chatSearchInput"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:inputType="text" />
+                android:inputType="text"
+                android:imeOptions="actionSearch"
+                android:textColor="@color/white"
+                android:textColorHint="@color/chat_muted_text"
+                android:textLocale="auto" />
         </com.google.android.material.textfield.TextInputLayout>
 
         <com.google.android.material.button.MaterialButton
